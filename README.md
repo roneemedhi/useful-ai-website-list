@@ -1,5 +1,13 @@
 # 🌐 All The Useful AI Websites
 
+## About this fork
+
+This is a fork maintained by [Ronee Medhi](https://productbyronee.me) for reference and evaluation. It is kept here to follow the upstream curated list of useful AI websites. All credit for the original project goes to its upstream authors, and the upstream documentation in this README is preserved as published.
+
+- Upstream repository: [https://github.com/Divyanshigarg/Useful-AI-WEBSITE-LIST](https://github.com/Divyanshigarg/Useful-AI-WEBSITE-LIST)
+- Portfolio: [productbyronee.me](https://productbyronee.me)
+- Licence: upstream MIT licence, see [LICENSE](LICENSE)
+
 
 | Name                         | URL                                                          |
 | ---------------------------- | ------------------------------------------------------------ |
